@@ -9,15 +9,15 @@ authors:
   - Fan Yang
   - Meng Li
 
-date: "2026-03-08T00:00:00Z"
+date: "2027-04-26T00:00:00Z"
 doi: ''
 
-publishDate: "2026-03-08T00:00:00Z"
+publishDate: "2026-12-18T00:00:00Z"
 
-publication_types: ['article']
+publication_types: ['paper-conference']
 
-publication: In *arXiv preprint arXiv:2603.07416 (2026)*
-publication_short: In *arXiv 2026*
+publication: In *International Conference on Learning Representations (ICLR) 2027*
+publication_short: In *ICLR 2027*
 
 abstract: ''
 
